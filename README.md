@@ -5,7 +5,7 @@ Cloud Administrator at **Trust Fintech Limited**, building and managing cloud in
 - 🔧 Working on multi-cloud architecture, cost optimization (FinOps), and operational efficiency for financial platforms
 - ☁️ Comfortable across Cognito, API Gateway, Lambda, DynamoDB, S3, Rekognition, and Amplify
 - 🎤 Speaker & active member of the **AWS User Group Nagpur** community
-- 📍 Based in Nagpur, Maharashtra, India
+- 📍 Based in India
 
 ---
 
