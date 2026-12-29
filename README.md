@@ -5,7 +5,7 @@ Cloud. Crafted. ☁️
 AWS Cloud Engineer with nearly 3 years across AWS and Azure — infrastructure
 as code, FinOps, and serverless. AWS community speaker.
 
-- 🏅 AWS Certified Solutions Architect – Associate · AI Practitioner · Cloud Practitioner
+- 🏅 AWS Certified AI Practitioner · Cloud Practitioner
 - 💰 FinOps work contributing to a 55% reduction in cloud expenditure
 - 🏗️ Managed 50+ AWS VPCs; Terraform/CloudFormation standardisation cut manual configuration by 40%
 - 🎤 Speaker at AWS community sessions (AWS User Group Nagpur and student builder events)
