@@ -2,6 +2,8 @@
 
 Cloud. Crafted. ☁️
 
+**AWS Cloud Engineer | Solutions Architect Associate | Terraform, FinOps, Docker, CI/CD**
+
 AWS Cloud Engineer with nearly 3 years across AWS and Azure — infrastructure
 as code, FinOps, and serverless. AWS community speaker.
 
